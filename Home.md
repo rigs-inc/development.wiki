@@ -2,4 +2,4 @@
 
 ## Job Posts
 
-Full-stack Developer Excersice
+[Full-stack Developer Excersice](https://github.com/rigs-inc/development/wiki/exercises-full-stack-developer)
